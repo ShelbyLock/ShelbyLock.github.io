@@ -41,3 +41,7 @@
 "IFIP":
   url: https://ifip-summerschool.github.io/
   color: "#00838f"
+
+"MAIOT":
+  url: https://dl.acm.org/doi/proceedings/10.1145/3861039
+  color: "#4527a0"
